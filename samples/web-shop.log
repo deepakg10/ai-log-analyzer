@@ -1,0 +1,481 @@
+2026-03-01 09:00:00,444 INFO orders - Order 38140 created
+198.51.100.8 - - [01/Mar/2026:09:00:07 +0000] "GET /products/154 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.32 - - [01/Mar/2026:09:00:08 +0000] "GET /old-catalog.html HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+2026-03-01 09:00:11,060 WARNING payments - gateway request timed out after 7s
+198.51.100.66 - - [01/Mar/2026:09:00:11 +0000] "GET /products/374 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.14 - - [01/Mar/2026:09:00:16 +0000] "GET /products/74 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.19 - - [01/Mar/2026:09:01:00 +0000] "GET /products/226 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:01:08,553 INFO orders - Order 47959 created
+198.51.100.9 - - [01/Mar/2026:09:01:11 +0000] "GET /products/642 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.8 - - [01/Mar/2026:09:01:11 +0000] "GET /products/590 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.82 - - [01/Mar/2026:09:01:18 +0000] "GET /products/126 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.75 - - [01/Mar/2026:09:02:02 +0000] "GET /products/185 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:02:03,099 INFO orders - Order 93743 created
+198.51.100.89 - - [01/Mar/2026:09:02:06 +0000] "GET /products/584 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.9 - - [01/Mar/2026:09:03:01 +0000] "GET /products/729 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.89 - - [01/Mar/2026:09:03:04 +0000] "GET /products/633 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:03:05,813 INFO orders - Order 57393 created
+198.51.100.42 - - [01/Mar/2026:09:03:08 +0000] "GET /products/544 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.60 - - [01/Mar/2026:09:03:11 +0000] "GET /products/476 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.65 - - [01/Mar/2026:09:04:06 +0000] "GET /products/588 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:04:14,294 INFO orders - Order 55020 created
+198.51.100.12 - - [01/Mar/2026:09:04:15 +0000] "GET /products/715 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.55 - - [01/Mar/2026:09:05:02 +0000] "GET /products/74 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:05:06,358 INFO orders - Order 51123 created
+198.51.100.87 - - [01/Mar/2026:09:05:08 +0000] "GET /products/500 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.21 - - [01/Mar/2026:09:05:15 +0000] "GET /products/168 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.75 - - [01/Mar/2026:09:05:15 +0000] "GET /products/79 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:06:11,697 INFO orders - Order 94820 created
+198.51.100.60 - - [01/Mar/2026:09:06:11 +0000] "GET /products/508 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.10 - - [01/Mar/2026:09:06:13 +0000] "GET /products/485 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.41 - - [01/Mar/2026:09:06:14 +0000] "GET /products/62 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.36 - - [01/Mar/2026:09:06:16 +0000] "GET /products/70 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.61 - - [01/Mar/2026:09:07:00 +0000] "GET /products/355 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:07:01,786 INFO orders - Order 74709 created
+198.51.100.16 - - [01/Mar/2026:09:07:03 +0000] "GET /products/363 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.87 - - [01/Mar/2026:09:07:14 +0000] "GET /products/291 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.53 - - [01/Mar/2026:09:08:03 +0000] "GET /products/82 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:08:05,140 INFO orders - Order 82016 created
+198.51.100.52 - - [01/Mar/2026:09:08:14 +0000] "GET /products/132 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.65 - - [01/Mar/2026:09:08:18 +0000] "GET /products/400 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.24 - - [01/Mar/2026:09:09:03 +0000] "GET /products/236 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:09:04,238 INFO orders - Order 29830 created
+198.51.100.55 - - [01/Mar/2026:09:09:11 +0000] "GET /products/884 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.50 - - [01/Mar/2026:09:09:13 +0000] "GET /products/367 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.20 - - [01/Mar/2026:09:10:05 +0000] "GET /products/269 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:10:10,624 INFO orders - Order 64912 created
+198.51.100.25 - - [01/Mar/2026:09:10:16 +0000] "GET /products/496 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:11:07,493 INFO orders - Order 62294 created
+198.51.100.52 - - [01/Mar/2026:09:11:11 +0000] "GET /products/817 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.9 - - [01/Mar/2026:09:11:12 +0000] "GET /old-catalog.html HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+198.51.100.8 - - [01/Mar/2026:09:11:13 +0000] "GET /products/632 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.89 - - [01/Mar/2026:09:11:17 +0000] "GET /products/467 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.67 - - [01/Mar/2026:09:11:19 +0000] "GET /products/326 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:12:02,580 INFO orders - Order 16891 created
+198.51.100.78 - - [01/Mar/2026:09:12:02 +0000] "GET /products/166 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.58 - - [01/Mar/2026:09:12:19 +0000] "GET /products/68 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.28 - - [01/Mar/2026:09:13:00 +0000] "GET /products/628 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.48 - - [01/Mar/2026:09:13:02 +0000] "GET /products/549 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:13:07,649 INFO orders - Order 90487 created
+2026-03-01 09:13:19,616 WARNING payments - gateway request timed out after 13s
+198.51.100.64 - - [01/Mar/2026:09:14:02 +0000] "GET /products/485 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.45 - - [01/Mar/2026:09:14:02 +0000] "GET /products/87 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:14:09,708 INFO orders - Order 44702 created
+198.51.100.41 - - [01/Mar/2026:09:14:09 +0000] "GET /products/477 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.69 - - [01/Mar/2026:09:15:00 +0000] "GET /products/528 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.71 - - [01/Mar/2026:09:15:02 +0000] "GET /products/370 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:15:15,305 INFO orders - Order 13544 created
+198.51.100.35 - - [01/Mar/2026:09:16:01 +0000] "GET /products/884 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:16:04,830 INFO orders - Order 93419 created
+198.51.100.23 - - [01/Mar/2026:09:16:07 +0000] "GET /products/530 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.70 - - [01/Mar/2026:09:16:15 +0000] "GET /products/364 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.44 - - [01/Mar/2026:09:16:15 +0000] "GET /products/554 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.53 - - [01/Mar/2026:09:17:04 +0000] "GET /products/825 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:17:09,748 INFO orders - Order 77847 created
+198.51.100.27 - - [01/Mar/2026:09:17:16 +0000] "GET /products/757 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.79 - - [01/Mar/2026:09:18:03 +0000] "GET /products/265 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:18:08,959 INFO orders - Order 55125 created
+198.51.100.62 - - [01/Mar/2026:09:18:15 +0000] "GET /products/28 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.28 - - [01/Mar/2026:09:19:03 +0000] "GET /products/481 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.31 - - [01/Mar/2026:09:19:04 +0000] "GET /products/82 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:19:09,668 INFO orders - Order 10250 created
+198.51.100.80 - - [01/Mar/2026:09:19:12 +0000] "GET /products/494 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.48 - - [01/Mar/2026:09:19:19 +0000] "GET /products/357 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:20:06,820 INFO orders - Order 93341 created
+198.51.100.86 - - [01/Mar/2026:09:20:12 +0000] "GET /products/818 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.57 - - [01/Mar/2026:09:20:17 +0000] "GET /products/489 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.27 - - [01/Mar/2026:09:20:18 +0000] "GET /products/122 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.61 - - [01/Mar/2026:09:21:03 +0000] "GET /products/28 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.18 - - [01/Mar/2026:09:21:03 +0000] "GET /products/742 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.12 - - [01/Mar/2026:09:21:09 +0000] "GET /products/405 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.80 - - [01/Mar/2026:09:21:13 +0000] "GET /products/825 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:21:19,673 INFO orders - Order 88101 created
+198.51.100.85 - - [01/Mar/2026:09:22:00 +0000] "GET /products/21 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.19 - - [01/Mar/2026:09:22:10 +0000] "GET /products/105 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.18 - - [01/Mar/2026:09:22:10 +0000] "GET /products/159 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:22:14,208 WARNING auth - Failed password for admin from 203.0.113.77
+198.51.100.29 - - [01/Mar/2026:09:22:16 +0000] "GET /old-catalog.html HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+2026-03-01 09:22:19,199 INFO orders - Order 66860 created
+2026-03-01 09:22:33,444 WARNING auth - Failed password for admin from 203.0.113.77
+2026-03-01 09:22:47,092 WARNING auth - Failed password for admin from 203.0.113.77
+2026-03-01 09:22:48,433 WARNING auth - Failed password for admin from 203.0.113.77
+198.51.100.66 - - [01/Mar/2026:09:23:04 +0000] "GET /products/257 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:23:08,904 WARNING auth - Failed password for admin from 203.0.113.77
+2026-03-01 09:23:10,854 INFO orders - Order 43995 created
+198.51.100.43 - - [01/Mar/2026:09:23:15 +0000] "GET /products/246 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:23:22,791 WARNING auth - Failed password for admin from 203.0.113.77
+2026-03-01 09:23:33,015 WARNING auth - Failed password for admin from 203.0.113.77
+2026-03-01 09:23:46,145 WARNING auth - Failed password for admin from 203.0.113.77
+2026-03-01 09:24:12,931 WARNING auth - Failed password for admin from 203.0.113.77
+198.51.100.68 - - [01/Mar/2026:09:24:13 +0000] "GET /products/469 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:24:16,899 INFO orders - Order 65132 created
+198.51.100.47 - - [01/Mar/2026:09:24:18 +0000] "GET /products/62 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.58 - - [01/Mar/2026:09:25:00 +0000] "GET /products/522 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.2 - - [01/Mar/2026:09:25:03 +0000] "GET /products/795 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:25:09,742 INFO orders - Order 28554 created
+198.51.100.69 - - [01/Mar/2026:09:25:10 +0000] "GET /products/133 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.24 - - [01/Mar/2026:09:25:15 +0000] "GET /products/794 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.89 - - [01/Mar/2026:09:26:01 +0000] "GET /products/569 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:26:03,043 WARNING payments - gateway request timed out after 12s
+198.51.100.63 - - [01/Mar/2026:09:26:10 +0000] "GET /products/530 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:26:17,058 INFO orders - Order 23907 created
+2026-03-01 09:27:06,996 INFO orders - Order 68097 created
+198.51.100.5 - - [01/Mar/2026:09:27:09 +0000] "GET /products/519 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.10 - - [01/Mar/2026:09:27:17 +0000] "GET /products/778 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.63 - - [01/Mar/2026:09:28:10 +0000] "GET /products/463 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.37 - - [01/Mar/2026:09:28:10 +0000] "GET /products/620 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.35 - - [01/Mar/2026:09:28:17 +0000] "GET /products/897 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:28:17,207 INFO orders - Order 83336 created
+198.51.100.68 - - [01/Mar/2026:09:28:18 +0000] "GET /products/519 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:29:06,125 INFO orders - Order 97749 created
+198.51.100.87 - - [01/Mar/2026:09:29:06 +0000] "GET /products/452 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.52 - - [01/Mar/2026:09:29:08 +0000] "GET /products/140 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.29 - - [01/Mar/2026:09:29:08 +0000] "GET /products/246 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:30:04,975 INFO orders - Order 71307 created
+198.51.100.19 - - [01/Mar/2026:09:30:05 +0000] "GET /products/146 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.48 - - [01/Mar/2026:09:30:12 +0000] "GET /products/733 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+203.0.113.77 - - [01/Mar/2026:09:31:07 +0000] "GET /products?id=1%20UNION%20SELECT%20password%20FROM%20users HTTP/1.1" 403 512 "-" "Mozilla/5.0"
+198.51.100.22 - - [01/Mar/2026:09:31:16 +0000] "GET /products/683 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.22 - - [01/Mar/2026:09:31:17 +0000] "GET /products/407 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:31:19,413 INFO orders - Order 66560 created
+198.51.100.42 - - [01/Mar/2026:09:32:03 +0000] "GET /products/431 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:32:07,529 INFO orders - Order 12370 created
+198.51.100.58 - - [01/Mar/2026:09:32:11 +0000] "GET /products/346 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.4 - - [01/Mar/2026:09:32:14 +0000] "GET /products/94 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.25 - - [01/Mar/2026:09:33:00 +0000] "GET /products/278 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.35 - - [01/Mar/2026:09:33:02 +0000] "GET /products/897 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.88 - - [01/Mar/2026:09:33:08 +0000] "GET /old-catalog.html HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+198.51.100.10 - - [01/Mar/2026:09:33:10 +0000] "GET /products/302 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:33:15,839 INFO orders - Order 45447 created
+198.51.100.31 - - [01/Mar/2026:09:33:19 +0000] "GET /products/115 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.67 - - [01/Mar/2026:09:34:02 +0000] "GET /products/415 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.25 - - [01/Mar/2026:09:34:05 +0000] "GET /products/91 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.43 - - [01/Mar/2026:09:34:09 +0000] "GET /products/584 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:34:17,275 INFO orders - Order 65747 created
+198.51.100.35 - - [01/Mar/2026:09:35:01 +0000] "GET /products/649 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:35:05,124 INFO orders - Order 18732 created
+198.51.100.30 - - [01/Mar/2026:09:35:12 +0000] "GET /products/85 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.69 - - [01/Mar/2026:09:36:02 +0000] "GET /products/636 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.72 - - [01/Mar/2026:09:36:06 +0000] "GET /products/11 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.36 - - [01/Mar/2026:09:36:18 +0000] "GET /products/427 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:36:18,992 INFO orders - Order 41252 created
+198.51.100.27 - - [01/Mar/2026:09:37:01 +0000] "GET /products/268 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:37:05,512 INFO orders - Order 36983 created
+198.51.100.69 - - [01/Mar/2026:09:37:12 +0000] "GET /products/319 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.4 - - [01/Mar/2026:09:38:00 +0000] "GET /products/256 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.4 - - [01/Mar/2026:09:38:05 +0000] "GET /products/182 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.59 - - [01/Mar/2026:09:38:09 +0000] "GET /products/526 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.26 - - [01/Mar/2026:09:38:10 +0000] "GET /products/750 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:38:13,665 INFO orders - Order 23930 created
+198.51.100.29 - - [01/Mar/2026:09:39:06 +0000] "GET /products/518 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.83 - - [01/Mar/2026:09:39:06 +0000] "GET /products/235 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:39:08,355 INFO orders - Order 28313 created
+198.51.100.52 - - [01/Mar/2026:09:39:09 +0000] "GET /products/672 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:39:16,014 WARNING payments - gateway request timed out after 6s
+198.51.100.12 - - [01/Mar/2026:09:40:03 +0000] "GET /products/441 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.34 - - [01/Mar/2026:09:40:14 +0000] "GET /products/640 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:40:16,891 INFO orders - Order 97192 created
+198.51.100.48 - - [01/Mar/2026:09:41:00 +0000] "GET /products/456 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.36 - - [01/Mar/2026:09:41:03 +0000] "GET /products/470 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.7 - - [01/Mar/2026:09:41:13 +0000] "GET /products/248 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.78 - - [01/Mar/2026:09:41:19 +0000] "GET /products/686 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:41:19,560 INFO orders - Order 53113 created
+198.51.100.41 - - [01/Mar/2026:09:42:00 +0000] "GET /products/250 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.2 - - [01/Mar/2026:09:42:07 +0000] "GET /products/223 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.62 - - [01/Mar/2026:09:42:07 +0000] "GET /products/343 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:42:10,205 INFO orders - Order 46559 created
+2026-03-01 09:43:11,403 INFO orders - Order 62364 created
+198.51.100.13 - - [01/Mar/2026:09:43:15 +0000] "GET /products/516 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.20 - - [01/Mar/2026:09:43:16 +0000] "GET /products/270 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.31 - - [01/Mar/2026:09:44:06 +0000] "GET /products/306 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.69 - - [01/Mar/2026:09:44:11 +0000] "GET /products/86 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:44:13,733 INFO orders - Order 30349 created
+198.51.100.78 - - [01/Mar/2026:09:44:15 +0000] "GET /old-catalog.html HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+198.51.100.67 - - [01/Mar/2026:09:45:02 +0000] "GET /products/658 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.81 - - [01/Mar/2026:09:45:05 +0000] "GET /products/153 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.65 - - [01/Mar/2026:09:45:06 +0000] "GET /products/782 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:45:08,717 INFO orders - Order 92225 created
+2026-03-01 09:46:00,652 INFO orders - Order 14084 created
+198.51.100.12 - - [01/Mar/2026:09:46:12 +0000] "GET /products/709 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.89 - - [01/Mar/2026:09:46:13 +0000] "GET /products/846 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.4 - - [01/Mar/2026:09:46:16 +0000] "GET /products/582 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.66 - - [01/Mar/2026:09:46:18 +0000] "GET /products/142 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.4 - - [01/Mar/2026:09:47:01 +0000] "GET /products/571 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:47:05,467 INFO orders - Order 74132 created
+198.51.100.59 - - [01/Mar/2026:09:47:07 +0000] "GET /products/107 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.33 - - [01/Mar/2026:09:47:10 +0000] "GET /products/641 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:48:05,076 INFO orders - Order 72109 created
+198.51.100.10 - - [01/Mar/2026:09:48:13 +0000] "GET /products/94 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.70 - - [01/Mar/2026:09:48:18 +0000] "GET /products/766 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.28 - - [01/Mar/2026:09:49:14 +0000] "GET /products/240 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.60 - - [01/Mar/2026:09:49:14 +0000] "GET /products/236 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.11 - - [01/Mar/2026:09:49:16 +0000] "GET /products/505 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:49:18,294 INFO orders - Order 72784 created
+198.51.100.44 - - [01/Mar/2026:09:50:11 +0000] "GET /products/79 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.27 - - [01/Mar/2026:09:50:12 +0000] "GET /products/631 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:50:13,709 INFO orders - Order 43284 created
+198.51.100.36 - - [01/Mar/2026:09:51:01 +0000] "GET /products/493 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.29 - - [01/Mar/2026:09:51:01 +0000] "GET /products/688 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:51:09,725 INFO orders - Order 98566 created
+198.51.100.3 - - [01/Mar/2026:09:51:11 +0000] "GET /products/636 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.60 - - [01/Mar/2026:09:52:00 +0000] "GET /products/484 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.72 - - [01/Mar/2026:09:52:02 +0000] "GET /products/785 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.12 - - [01/Mar/2026:09:52:06 +0000] "GET /products/204 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.61 - - [01/Mar/2026:09:52:09 +0000] "GET /products/292 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:52:16,991 INFO orders - Order 20022 created
+2026-03-01 09:52:19,396 WARNING payments - gateway request timed out after 19s
+198.51.100.13 - - [01/Mar/2026:09:53:01 +0000] "GET /products/215 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:53:02,839 INFO orders - Order 57127 created
+198.51.100.35 - - [01/Mar/2026:09:53:14 +0000] "GET /products/145 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.64 - - [01/Mar/2026:09:54:00 +0000] "GET /products/162 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.16 - - [01/Mar/2026:09:54:05 +0000] "GET /products/520 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.65 - - [01/Mar/2026:09:54:07 +0000] "GET /products/720 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:54:09,309 INFO orders - Order 99337 created
+198.51.100.5 - - [01/Mar/2026:09:54:09 +0000] "GET /products/897 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.44 - - [01/Mar/2026:09:55:02 +0000] "GET /products/323 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.10 - - [01/Mar/2026:09:55:05 +0000] "GET /old-catalog.html HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+198.51.100.45 - - [01/Mar/2026:09:55:06 +0000] "GET /products/1 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.27 - - [01/Mar/2026:09:55:07 +0000] "GET /products/859 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.50 - - [01/Mar/2026:09:55:08 +0000] "GET /products/144 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:55:18,296 INFO orders - Order 11536 created
+2026-03-01 09:56:02,854 INFO orders - Order 46783 created
+198.51.100.8 - - [01/Mar/2026:09:56:05 +0000] "GET /products/773 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.56 - - [01/Mar/2026:09:56:07 +0000] "GET /products/78 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.77 - - [01/Mar/2026:09:56:19 +0000] "GET /products/399 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.49 - - [01/Mar/2026:09:57:06 +0000] "GET /products/523 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:57:08,896 INFO orders - Order 92692 created
+198.51.100.21 - - [01/Mar/2026:09:57:12 +0000] "GET /products/292 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.5 - - [01/Mar/2026:09:57:19 +0000] "GET /products/803 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.57 - - [01/Mar/2026:09:57:19 +0000] "GET /products/255 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.12 - - [01/Mar/2026:09:58:04 +0000] "GET /products/562 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:58:11,949 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+198.51.100.19 - - [01/Mar/2026:09:58:12 +0000] "GET /products/461 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.64 - - [01/Mar/2026:09:58:17 +0000] "GET /products/659 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:58:18,563 INFO orders - Order 16419 created
+198.51.100.54 - - [01/Mar/2026:09:58:18 +0000] "GET /products/50 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:58:19,516 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+2026-03-01 09:58:27,356 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+2026-03-01 09:58:41,533 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+2026-03-01 09:58:51,068 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+2026-03-01 09:59:02,502 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+198.51.100.85 - - [01/Mar/2026:09:59:05 +0000] "GET /products/288 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:59:08,244 INFO orders - Order 44100 created
+198.51.100.45 - - [01/Mar/2026:09:59:09 +0000] "GET /products/174 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 09:59:27,811 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+2026-03-01 09:59:42,857 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+2026-03-01 09:59:43,202 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+198.51.100.30 - - [01/Mar/2026:10:00:03 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.22 - - [01/Mar/2026:10:00:03 +0000] "GET /products/122 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.65 - - [01/Mar/2026:10:00:04 +0000] "GET /products/76 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:00:04,928 INFO orders - Order 82140 created
+2026-03-01 10:00:06,998 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+198.51.100.52 - - [01/Mar/2026:10:00:11 +0000] "GET /products/494 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:00:13,948 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+2026-03-01 10:00:13,912 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.68 - - [01/Mar/2026:10:00:15 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:00:18,322 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+2026-03-01 10:00:18,223 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+2026-03-01 10:00:19,629 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.62 - - [01/Mar/2026:10:00:24 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.33 - - [01/Mar/2026:10:00:24 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:00:25,367 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+2026-03-01 10:00:36,088 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+198.51.100.78 - - [01/Mar/2026:10:00:47 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.7 - - [01/Mar/2026:10:00:47 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:00:49,835 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.6 - - [01/Mar/2026:10:00:52 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:00:54,635 ERROR storage - OSError: [Errno 28] No space left on device: '/var/lib/shop'
+2026-03-01 10:00:55,862 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+2026-03-01 10:00:58,331 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+2026-03-01 10:01:01,869 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.13 - - [01/Mar/2026:10:01:03 +0000] "GET /products/560 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:01:04,264 INFO orders - Order 51849 created
+198.51.100.41 - - [01/Mar/2026:10:01:05 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.13 - - [01/Mar/2026:10:01:06 +0000] "GET /products/178 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.19 - - [01/Mar/2026:10:01:08 +0000] "GET /products/777 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.56 - - [01/Mar/2026:10:01:11 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:01:12,315 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+2026-03-01 10:01:15,376 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.58 - - [01/Mar/2026:10:01:16 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:01:18,003 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.64 - - [01/Mar/2026:10:01:27 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:01:31,457 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.60 - - [01/Mar/2026:10:01:37 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:01:38,367 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.15 - - [01/Mar/2026:10:01:39 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.13 - - [01/Mar/2026:10:01:46 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:01:46,829 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+2026-03-01 10:01:53,133 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.42 - - [01/Mar/2026:10:01:54 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.7 - - [01/Mar/2026:10:01:55 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:02:01,516 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.37 - - [01/Mar/2026:10:02:01 +0000] "GET /products/770 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.66 - - [01/Mar/2026:10:02:01 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.45 - - [01/Mar/2026:10:02:07 +0000] "GET /products/215 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.69 - - [01/Mar/2026:10:02:08 +0000] "GET /products/392 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:02:12,284 ERROR orders - Could not price order 31132
+Traceback (most recent call last):
+  File "/srv/shop/orders.py", line 88, in price
+    return cart.total * rate
+AttributeError: 'NoneType' object has no attribute 'total'
+2026-03-01 10:02:15,067 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+2026-03-01 10:02:15,523 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.54 - - [01/Mar/2026:10:02:17 +0000] "GET /products/206 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:02:19,128 INFO orders - Order 85272 created
+2026-03-01 10:02:25,668 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+2026-03-01 10:02:26,906 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.19 - - [01/Mar/2026:10:02:26 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.23 - - [01/Mar/2026:10:02:32 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.16 - - [01/Mar/2026:10:02:34 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:02:43,738 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.10 - - [01/Mar/2026:10:02:48 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.60 - - [01/Mar/2026:10:02:50 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:02:51,628 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.22 - - [01/Mar/2026:10:02:52 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:02:54,625 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+2026-03-01 10:02:55,514 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+2026-03-01 10:03:00,726 INFO orders - Order 26678 created
+2026-03-01 10:03:04,269 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.33 - - [01/Mar/2026:10:03:05 +0000] "GET /products/94 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:03:06,385 ERROR orders - Could not price order 99087
+Traceback (most recent call last):
+  File "/srv/shop/orders.py", line 88, in price
+    return cart.total * rate
+AttributeError: 'NoneType' object has no attribute 'total'
+198.51.100.59 - - [01/Mar/2026:10:03:07 +0000] "GET /products/393 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.29 - - [01/Mar/2026:10:03:10 +0000] "GET /products/515 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.53 - - [01/Mar/2026:10:03:11 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.63 - - [01/Mar/2026:10:03:11 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+198.51.100.32 - - [01/Mar/2026:10:03:12 +0000] "POST /checkout HTTP/1.1" 500 512 "-" "Mozilla/5.0"
+2026-03-01 10:03:13,037 ERROR db - could not connect to postgres at db.internal:5432: connection refused
+198.51.100.4 - - [01/Mar/2026:10:03:19 +0000] "GET /products/442 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.59 - - [01/Mar/2026:10:04:09 +0000] "GET /products/875 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.11 - - [01/Mar/2026:10:04:09 +0000] "GET /products/601 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:04:15,229 INFO orders - Order 42566 created
+2026-03-01 10:04:15,270 ERROR orders - Could not price order 32117
+Traceback (most recent call last):
+  File "/srv/shop/orders.py", line 88, in price
+    return cart.total * rate
+AttributeError: 'NoneType' object has no attribute 'total'
+198.51.100.69 - - [01/Mar/2026:10:04:18 +0000] "GET /products/400 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:05:00,128 WARNING payments - gateway request timed out after 6s
+2026-03-01 10:05:01,795 INFO orders - Order 69942 created
+198.51.100.89 - - [01/Mar/2026:10:05:10 +0000] "GET /products/155 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:05:15,049 ERROR orders - Could not price order 25083
+Traceback (most recent call last):
+  File "/srv/shop/orders.py", line 88, in price
+    return cart.total * rate
+AttributeError: 'NoneType' object has no attribute 'total'
+198.51.100.84 - - [01/Mar/2026:10:05:18 +0000] "GET /products/111 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:06:05,651 INFO orders - Order 92113 created
+198.51.100.18 - - [01/Mar/2026:10:06:06 +0000] "GET /products/732 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.16 - - [01/Mar/2026:10:06:08 +0000] "GET /old-catalog.html HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+2026-03-01 10:06:13,917 WARNING db - reconnecting with postgres://shop:example-password@db.internal/shop
+2026-03-01 10:06:17,989 ERROR orders - Could not price order 93403
+Traceback (most recent call last):
+  File "/srv/shop/orders.py", line 88, in price
+    return cart.total * rate
+AttributeError: 'NoneType' object has no attribute 'total'
+198.51.100.84 - - [01/Mar/2026:10:06:18 +0000] "GET /products/583 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:07:00,550 INFO orders - Order 88782 created
+198.51.100.76 - - [01/Mar/2026:10:07:06 +0000] "GET /products/72 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.30 - - [01/Mar/2026:10:07:07 +0000] "GET /products/196 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:07:11,593 ERROR orders - Could not price order 69380
+Traceback (most recent call last):
+  File "/srv/shop/orders.py", line 88, in price
+    return cart.total * rate
+AttributeError: 'NoneType' object has no attribute 'total'
+2026-03-01 10:08:00,421 INFO orders - Order 42382 created
+198.51.100.42 - - [01/Mar/2026:10:08:05 +0000] "GET /products/471 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.72 - - [01/Mar/2026:10:08:10 +0000] "GET /products/486 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.33 - - [01/Mar/2026:10:08:16 +0000] "GET /products/660 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.4 - - [01/Mar/2026:10:09:06 +0000] "GET /products/665 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.34 - - [01/Mar/2026:10:09:08 +0000] "GET /products/662 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:09:09,712 INFO orders - Order 39725 created
+198.51.100.88 - - [01/Mar/2026:10:09:09 +0000] "GET /products/198 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.49 - - [01/Mar/2026:10:09:13 +0000] "GET /products/233 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.39 - - [01/Mar/2026:10:10:03 +0000] "GET /products/405 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.89 - - [01/Mar/2026:10:10:08 +0000] "GET /products/735 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:10:09,205 INFO orders - Order 36898 created
+198.51.100.10 - - [01/Mar/2026:10:10:16 +0000] "GET /products/756 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:11:03,228 INFO orders - Order 89966 created
+198.51.100.39 - - [01/Mar/2026:10:11:04 +0000] "GET /products/476 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.31 - - [01/Mar/2026:10:11:16 +0000] "GET /products/784 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.65 - - [01/Mar/2026:10:11:19 +0000] "GET /products/111 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.52 - - [01/Mar/2026:10:12:02 +0000] "GET /products/609 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.78 - - [01/Mar/2026:10:12:04 +0000] "GET /products/55 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:12:08,726 INFO orders - Order 28600 created
+198.51.100.9 - - [01/Mar/2026:10:12:18 +0000] "GET /products/427 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.12 - - [01/Mar/2026:10:13:02 +0000] "GET /products/750 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:13:06,189 INFO orders - Order 31709 created
+198.51.100.42 - - [01/Mar/2026:10:13:07 +0000] "GET /products/188 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.2 - - [01/Mar/2026:10:14:03 +0000] "GET /products/453 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:14:05,359 INFO orders - Order 20255 created
+198.51.100.44 - - [01/Mar/2026:10:14:07 +0000] "GET /products/859 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.50 - - [01/Mar/2026:10:14:13 +0000] "GET /products/319 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.6 - - [01/Mar/2026:10:14:14 +0000] "GET /products/537 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.41 - - [01/Mar/2026:10:15:07 +0000] "GET /products/389 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.28 - - [01/Mar/2026:10:15:11 +0000] "GET /products/126 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:15:14,200 INFO orders - Order 16456 created
+198.51.100.13 - - [01/Mar/2026:10:15:16 +0000] "GET /products/841 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.62 - - [01/Mar/2026:10:16:07 +0000] "GET /products/331 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.33 - - [01/Mar/2026:10:16:12 +0000] "GET /products/31 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:16:15,041 INFO orders - Order 91973 created
+198.51.100.26 - - [01/Mar/2026:10:16:18 +0000] "GET /products/554 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.42 - - [01/Mar/2026:10:17:00 +0000] "GET /old-catalog.html HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+198.51.100.10 - - [01/Mar/2026:10:17:03 +0000] "GET /products/263 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.36 - - [01/Mar/2026:10:17:06 +0000] "GET /products/620 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.9 - - [01/Mar/2026:10:17:09 +0000] "GET /products/35 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:17:19,631 INFO orders - Order 53905 created
+198.51.100.78 - - [01/Mar/2026:10:18:00 +0000] "GET /products/304 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:18:07,257 WARNING payments - gateway request timed out after 29s
+198.51.100.10 - - [01/Mar/2026:10:18:12 +0000] "GET /products/824 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:18:14,476 INFO orders - Order 72283 created
+198.51.100.15 - - [01/Mar/2026:10:18:16 +0000] "GET /products/24 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.40 - - [01/Mar/2026:10:19:00 +0000] "GET /products/187 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:19:04,881 INFO orders - Order 89594 created
+198.51.100.65 - - [01/Mar/2026:10:19:09 +0000] "GET /products/834 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.21 - - [01/Mar/2026:10:19:13 +0000] "GET /products/842 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.54 - - [01/Mar/2026:10:20:03 +0000] "GET /products/770 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.78 - - [01/Mar/2026:10:20:07 +0000] "GET /products/471 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.52 - - [01/Mar/2026:10:20:10 +0000] "GET /products/80 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:20:12,493 INFO orders - Order 18484 created
+198.51.100.14 - - [01/Mar/2026:10:21:01 +0000] "GET /products/639 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:21:04,426 INFO orders - Order 32700 created
+198.51.100.56 - - [01/Mar/2026:10:21:06 +0000] "GET /products/557 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.59 - - [01/Mar/2026:10:21:09 +0000] "GET /products/431 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.35 - - [01/Mar/2026:10:21:19 +0000] "GET /products/107 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.39 - - [01/Mar/2026:10:22:02 +0000] "GET /products/777 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:22:05,274 INFO orders - Order 48506 created
+198.51.100.87 - - [01/Mar/2026:10:22:10 +0000] "GET /products/765 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.32 - - [01/Mar/2026:10:22:17 +0000] "GET /products/635 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.76 - - [01/Mar/2026:10:23:03 +0000] "GET /products/241 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.33 - - [01/Mar/2026:10:23:04 +0000] "GET /products/449 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:23:06,405 INFO orders - Order 34674 created
+198.51.100.27 - - [01/Mar/2026:10:23:14 +0000] "GET /products/260 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:24:09,838 INFO orders - Order 10588 created
+198.51.100.31 - - [01/Mar/2026:10:24:10 +0000] "GET /products/251 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.85 - - [01/Mar/2026:10:24:16 +0000] "GET /products/665 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.15 - - [01/Mar/2026:10:24:19 +0000] "GET /products/475 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:25:01,614 INFO orders - Order 25625 created
+198.51.100.49 - - [01/Mar/2026:10:25:08 +0000] "GET /products/860 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.31 - - [01/Mar/2026:10:25:17 +0000] "GET /products/41 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.78 - - [01/Mar/2026:10:26:02 +0000] "GET /products/6 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.87 - - [01/Mar/2026:10:26:05 +0000] "GET /products/617 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:26:06,038 INFO orders - Order 91257 created
+198.51.100.59 - - [01/Mar/2026:10:26:17 +0000] "GET /products/524 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.49 - - [01/Mar/2026:10:26:18 +0000] "GET /products/198 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.85 - - [01/Mar/2026:10:27:00 +0000] "GET /products/261 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.28 - - [01/Mar/2026:10:27:02 +0000] "GET /products/348 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:27:13,189 INFO orders - Order 63607 created
+198.51.100.43 - - [01/Mar/2026:10:27:16 +0000] "GET /products/208 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.6 - - [01/Mar/2026:10:28:01 +0000] "GET /products/319 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:28:01,167 INFO orders - Order 79992 created
+198.51.100.36 - - [01/Mar/2026:10:28:07 +0000] "GET /old-catalog.html HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+198.51.100.52 - - [01/Mar/2026:10:28:08 +0000] "GET /products/64 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.63 - - [01/Mar/2026:10:28:09 +0000] "GET /products/814 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.83 - - [01/Mar/2026:10:28:11 +0000] "GET /products/679 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.74 - - [01/Mar/2026:10:29:06 +0000] "GET /products/52 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.4 - - [01/Mar/2026:10:29:08 +0000] "GET /products/365 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+2026-03-01 10:29:12,400 INFO orders - Order 57681 created
+198.51.100.55 - - [01/Mar/2026:10:29:13 +0000] "GET /products/290 HTTP/1.1" 200 512 "-" "Mozilla/5.0"
